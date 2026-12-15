@@ -1,10 +1,10 @@
 {
-  "version": "2.8.0",
-  "versionCode": 30,
-  "publishedAt": "2026-11-29T20:00:59Z",
-  "notes": "SurfaceLink RDP v2.8.0: Native Windows 11 ARM64 & x64 (AMD/Intel) Auto-Updater + Android In-App-Updater & VPN/WLAN-Stabilität.",
-  "windowsArm64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.8.0/SurfaceLink.Host.exe.enc",
-  "windowsX64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.8.0/SurfaceLink.Host-win-x64.exe.enc",
-  "androidApkUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.8.0/SurfaceLink-Client-arm64-release.apk",
-  "androidApkEncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.8.0/SurfaceLink-Client.apk.enc"
+  "version": "2.9.0",
+  "versionCode": 31,
+  "publishedAt": "2026-12-15T17:14:04Z",
+  "notes": "SurfaceLink RDP v2.9.0: Echter Windows-11-Systemdienst (läuft schon vor der Anmeldung am Sperrbildschirm), selbstheilender 3-fach Autostart + 5-Minuten-Watchdog, Tray-Wiederherstellung & ARM64/x64 Auto-Updater.",
+  "windowsArm64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.9.0/SurfaceLink.Host.exe.enc",
+  "windowsX64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.9.0/SurfaceLink.Host-win-x64.exe.enc",
+  "androidApkUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.9.0/SurfaceLink-Client-arm64-release.apk",
+  "androidApkEncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.9.0/SurfaceLink-Client.apk.enc"
 }
