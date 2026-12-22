@@ -1,10 +1,10 @@
 {
-  "version": "2.9.0",
-  "versionCode": 31,
-  "publishedAt": "2026-12-15T17:14:04Z",
-  "notes": "SurfaceLink RDP v2.9.0: Echter Windows-11-Systemdienst (läuft schon vor der Anmeldung am Sperrbildschirm), selbstheilender 3-fach Autostart + 5-Minuten-Watchdog, Tray-Wiederherstellung & ARM64/x64 Auto-Updater.",
-  "windowsArm64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.9.0/SurfaceLink.Host.exe.enc",
-  "windowsX64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.9.0/SurfaceLink.Host-win-x64.exe.enc",
-  "androidApkUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.9.0/SurfaceLink-Client-arm64-release.apk",
-  "androidApkEncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v2.9.0/SurfaceLink-Client.apk.enc"
+  "version": "3.0.0",
+  "versionCode": 32,
+  "publishedAt": "2026-12-22T22:11:33Z",
+  "notes": "SurfaceLink RDP v3.0.0: Mehrere PCs mit einem Handy nutzen (eigene Kopplung pro PC), stabile Kopplung nach Neustart, direkte LAN-Verbindung über den Windows-Dienst & Remote-Apps starten sichtbar auf dem Desktop.",
+  "windowsArm64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.0.0/SurfaceLink.Host.exe.enc",
+  "windowsX64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.0.0/SurfaceLink.Host-win-x64.exe.enc",
+  "androidApkUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.0.0/SurfaceLink-Client-arm64-release.apk",
+  "androidApkEncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.0.0/SurfaceLink-Client.apk.enc"
 }
