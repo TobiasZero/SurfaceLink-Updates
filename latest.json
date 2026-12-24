@@ -1,10 +1,10 @@
 {
-  "version": "3.1.0",
-  "versionCode": 33,
-  "publishedAt": "2026-12-22T23:33:17Z",
-  "notes": "SurfaceLink RDP v3.1.0: Verbinden nur mit dem Google-Konto, ohne Windows-Passwort (auch am Sperrbildschirm), und eine besser abgesicherte Kopplung. Updates installiert die App ab jetzt selbst.",
-  "windowsArm64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.1.0/SurfaceLink.Host.exe.enc",
-  "windowsX64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.1.0/SurfaceLink.Host-win-x64.exe.enc",
-  "androidApkUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.1.0/SurfaceLink-Client-arm64-release.apk",
-  "androidApkEncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.1.0/SurfaceLink-Client.apk.enc"
+  "version": "3.2.0",
+  "versionCode": 34,
+  "publishedAt": "2026-12-24T19:47:53Z",
+  "notes": "SurfaceLink RDP v3.2.0: Die Bildschirmfläche des PCs passt sich genau an das Handy an, und am PC ist der Bildschirm währenddessen schwarz und gesperrt. Deine PCs können sich gegenseitig öffnen und auch dein Handy, wenn du es in der App freigibst.",
+  "windowsArm64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.2.0/SurfaceLink.Host.exe.enc",
+  "windowsX64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.2.0/SurfaceLink.Host-win-x64.exe.enc",
+  "androidApkUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.2.0/SurfaceLink-Client-arm64-release.apk",
+  "androidApkEncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.2.0/SurfaceLink-Client.apk.enc"
 }
