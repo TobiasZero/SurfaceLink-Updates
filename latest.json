@@ -1,7 +1,7 @@
 {
   "version": "3.3.0",
   "versionCode": 35,
-  "publishedAt": "2026-12-24T22:32:46Z",
+  "publishedAt": "2026-12-24T22:41:38Z",
   "notes": "SurfaceLink RDP v3.3.0: Verbindungen überstehen jetzt einen Netzwechsel, Trennen lässt die App nicht mehr hängen und getippte Buchstaben erscheinen sofort. Vorschaubild und App-Liste sind verschlüsselt; bitte alle Geräte aktualisieren.",
   "windowsArm64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.3.0/SurfaceLink.Host.exe.enc",
   "windowsX64EncUrl": "https://github.com/TobiasZero/SurfaceLink-Updates/releases/download/v3.3.0/SurfaceLink.Host-win-x64.exe.enc",
